@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-container">
+      <h1 class="app-title">Weather</h1>
+
+      <section class="search-area">
+        <input id="cityInput" type="text" placeholder="Enter city name" aria-label="City name" />
+        <button id="searchBtn">Search</button>
+      </section>
+
+      <div id="loading" class="message hidden">Loading...</div>
+      <div id="error" class="message error hidden"></div>
+
+      <section id="weatherCard" class="card hidden" aria-live="polite">
+        <div class="card-header">
+          <h2 id="cityName">—</h2>
+          <img id="weatherIcon" src="" alt="weather icon" />
+        </div>
+        <div class="card-body">
+          <div class="metric">
+            <span class="label">Temperature</span>
+            <span id="temp">— °C</span>
+          </div>
+          <div class="metric">
+            <span class="label">Condition</span>
+            <span id="condition">—</span>
+          </div>
+          <div class="metric">
+            <span class="label">Humidity</span>
+            <span id="humidity">— %</span>
+          </div>
+          <div class="metric">
+            <span class="label">Wind</span>
+            <span id="wind">— m/s</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
